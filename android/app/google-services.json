@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "437127886961",
+    "project_id": "flutter-app-everth",
+    "storage_bucket": "flutter-app-everth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437127886961:android:a156c71cd570151a9503d0",
+        "android_client_info": {
+          "package_name": "com.example.actividad_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnraaXNkKW4TpL6NU-0Jquaygf8HKZ-io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
